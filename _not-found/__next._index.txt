@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[9630,[],""]
+3:I[1380,[],""]
+:HL["/detailing-style-demo/_next/static/css/5eef9bf4869b669d.css","style"]
+:HL["/detailing-style-demo/sequence/exploded/f_01.webp","image"]
+0:{"buildId":"Nkf3RdoUq_TK9Emoe773L","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/detailing-style-demo/_next/static/css/5eef9bf4869b669d.css","precedence":"next"}]],["$","html",null,{"lang":"ru","children":[["$","head",null,{"children":["$","link",null,{"rel":"preload","href":"/detailing-style-demo/sequence/exploded/f_01.webp","as":"image"}]}],["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]]}]]}],"loading":null,"isPartial":false}

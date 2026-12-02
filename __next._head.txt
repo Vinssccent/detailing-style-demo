@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[887,[],"ViewportBoundary"]
+4:I[887,[],"MetadataBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"Nkf3RdoUq_TK9Emoe773L","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],null]}],"loading":null,"isPartial":false}
+3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#040507"}]]
+6:[["$","title","0",{"children":"Detailing Style — 3D-конструктор защиты и ухода за автомобилем"}],["$","meta","1",{"name":"description","content":"Интерактивный 3D-гараж детейлинга: оклейка защитной плёнкой, полировка кузова и фар, химчистка салона и керамическое покрытие с точным расчётом в BYN."}],["$","link","2",{"rel":"manifest","href":"/detailing-style-demo/manifest.webmanifest"}]]

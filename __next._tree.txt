@@ -1,0 +1,3 @@
+:HL["/detailing-style-demo/_next/static/css/5eef9bf4869b669d.css","style"]
+:HL["/detailing-style-demo/sequence/exploded/f_01.webp","image"]
+0:{"buildId":"Nkf3RdoUq_TK9Emoe773L","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
