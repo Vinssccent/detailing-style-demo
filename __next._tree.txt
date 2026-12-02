@@ -1,4 +1,4 @@
-:HL["/detailing-style-demo/_next/static/css/507e4182756698a6.css","style"]
-:HL["/detailing-style-demo/images/hero-studio-mobile.webp","image",{"media":"(max-width: 767px)"}]
-:HL["/detailing-style-demo/images/hero-studio-desktop.webp","image",{"media":"(min-width: 768px)"}]
-0:{"buildId":"ae7MtELXLsu6nIE3K5WN-","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/detailing-style-demo/_next/static/css/3a23136d3f8e08ba.css","style"]
+:HL["/detailing-style-demo/sequence/exploded-mobile/f_01.webp","image",{"media":"(max-width: 767px)"}]
+:HL["/detailing-style-demo/sequence/exploded/f_01.webp","image",{"media":"(min-width: 768px)"}]
+0:{"buildId":"0VUSWHVCPNgUF51Lk6tLt","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
