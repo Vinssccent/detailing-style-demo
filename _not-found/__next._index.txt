@@ -1,7 +1,10 @@
 1:"$Sreact.fragment"
 2:I[9630,[],""]
 3:I[1380,[],""]
-:HL["/detailing-style-demo/_next/static/css/3a23136d3f8e08ba.css","style"]
-:HL["/detailing-style-demo/sequence/exploded-mobile/f_01.webp","image",{"media":"(max-width: 767px)"}]
-:HL["/detailing-style-demo/sequence/exploded/f_01.webp","image",{"media":"(min-width: 768px)"}]
-0:{"buildId":"KFxlfdQW5NMfEkX5_ST1H","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/detailing-style-demo/_next/static/css/3a23136d3f8e08ba.css","precedence":"next"}]],["$","html",null,{"lang":"ru","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","href":"/detailing-style-demo/sequence/exploded-mobile/f_01.webp","as":"image","media":"(max-width: 767px)"}],["$","link",null,{"rel":"preload","href":"/detailing-style-demo/sequence/exploded/f_01.webp","as":"image","media":"(min-width: 768px)"}]]}],["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]]}]]}],"loading":null,"isPartial":false}
+:HL["/detailing-style-demo/_next/static/css/186bb72830e2a36d.css","style"]
+:HL["/detailing-style-demo/_next/static/css/f9343a16245921e5.css","style"]
+:HL["/detailing-style-demo/parallax/s1-scene-1280.webp","image",{"media":"(max-width: 767px)"}]
+:HL["/detailing-style-demo/parallax/s1-mid-1280.webp","image",{"media":"(max-width: 767px)"}]
+:HL["/detailing-style-demo/parallax/s1-scene-3840.webp","image",{"media":"(min-width: 768px)"}]
+:HL["/detailing-style-demo/parallax/s1-mid-3840.webp","image",{"media":"(min-width: 768px)"}]
+0:{"buildId":"dIOrdkFvlz731w-Xzfcwg","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/detailing-style-demo/_next/static/css/186bb72830e2a36d.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/detailing-style-demo/_next/static/css/f9343a16245921e5.css","precedence":"next"}]],["$","html",null,{"lang":"ru","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","href":"/detailing-style-demo/parallax/s1-scene-1280.webp","as":"image","media":"(max-width: 767px)"}],["$","link",null,{"rel":"preload","href":"/detailing-style-demo/parallax/s1-mid-1280.webp","as":"image","media":"(max-width: 767px)"}],["$","link",null,{"rel":"preload","href":"/detailing-style-demo/parallax/s1-scene-3840.webp","as":"image","media":"(min-width: 768px)"}],["$","link",null,{"rel":"preload","href":"/detailing-style-demo/parallax/s1-mid-3840.webp","as":"image","media":"(min-width: 768px)"}]]}],["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]]}]]}],"loading":null,"isPartial":false}
