@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[887,[],"ViewportBoundary"]
+4:I[887,[],"MetadataBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"hi4qaqWBCbOpJ-XNnkYsh","rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],null]}],"loading":null,"isPartial":false}
+3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#08090c"}]]
+6:[["$","title","0",{"children":"Detailing Style — Защита кузова плёнкой, полировка и уход за авто"}],["$","meta","1",{"name":"description","content":"Ателье автодетейлинга: защита зон риска полиуретановой плёнкой, полировка лака и фар, химчистка салона с точным расчётом в BYN."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Detailing Style"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]]
